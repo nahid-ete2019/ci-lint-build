@@ -1,8 +1,8 @@
 # ci-lint-build
 
-A private test project for Nahid Hasan's blog post **"Add lint and build steps to your GitHub Actions CI pipeline"** (a draft, not published yet).
+A small example project for Nahid Hasan's blog post **"Add lint and build steps to your GitHub Actions CI pipeline"** ([read it on nhslab.net](https://nhslab.net/blog/lint-and-build-steps/)).
 
-It checks that the steps in the draft really work on GitHub Actions before the post goes out. It builds on the first post's project, [github-actions-ci-starter](https://github.com/nahid-ete2019/github-actions-ci-starter), which is left unchanged.
+It shows the steps in the post working on GitHub Actions. It builds on the first post's project, [github-actions-ci-starter](https://github.com/nahid-ete2019/github-actions-ci-starter), which is left unchanged.
 
 ## Files
 
